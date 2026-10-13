@@ -1,0 +1,3 @@
+Adapted portions of Rust in Minecraft, Copyright 2026 misterbobrust.
+Source: D:/VADYM-RUST-MC, version 0.1.2.
+PolyForm Noncommercial License 1.0.0. See VADYM-RUST-MC-LICENSE.txt.

@@ -1,0 +1,374 @@
+{
+  "version": "0.8.26",
+  "productName": "Rustiq",
+  "jar": "D:\\rust-in-minecraft\\build\\libs\\rustiq-0.8.26.jar",
+  "jarBytes": 477903844,
+  "sha256": "1ec34b80d99937cb0b8cfc68e6059f21f7033b125662722993c652b4d6971fcf",
+  "validatedAtUtc": "2026-10-10T02:09:01.326779+00:00",
+  "buildPassed": true,
+  "unitTests": {
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "nativeAndGeneratedHashesVerifiedInsideJar": 1323,
+  "qaDirectory": "run-qa",
+  "qaUsesSubagents": false,
+  "serverTestsRerun": true,
+  "serverTestsPassed": 34,
+  "serverReport": "asset-import/mechanics-0.8.26/server-report.xml",
+  "screenshots": [
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-half-wall-before-jump.png",
+      "sha256": "de501463e24a4cd89e06bfc996f559104b462732954e1ea2f18e7c7615aa63e8"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-half-wall-jump-result.png",
+      "sha256": "3b489744b113dc4c9854d377274fe2839139b8fce5fffc725ffbc21c7a629132"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-native-furnaces-and-ladder.png",
+      "sha256": "5c67e0cc2fdc6b76ad947d4e02dd32a94b294c1c92b537613ce605637e33b0e8"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-furnace-lit-ui.png",
+      "sha256": "69ce2bb3608e1f9fb10934a4baa5eccb124c1a43f55cc4f16cc9537836c293b8"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-large-furnace-world.png",
+      "sha256": "955940828aaa587f633036eb7acd6f9ea52dafc1167febe10a35c25e6292afe6"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-large-furnace-ui.png",
+      "sha256": "64e3ab91bbc66c42ac3a8fcc90321fbb5217c938ac63efcf47ca46be77508b10"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-ladder-front.png",
+      "sha256": "45c31fab6a11ce8331dd6f4ab1a0ce5c5a0220827a01a1b429d200f8611ed978"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-ladder-climbing.png",
+      "sha256": "d1050c439204d60cb75ec4c8b3b8b6870ce6d0a940e797f5be2d38ad939fad6b"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-ladder-climbing-top.png",
+      "sha256": "8a6841e55b1f28075f4a3bee60974f34bb4a612ee6200bf626d78e93e2b05c57"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-ladder-climb.png",
+      "sha256": "94967f0b41ec005c8f84e97c7c79ebe3476fc5f64b3ec0b8c9ec022e5ea59b2d"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-furnace-burning.png",
+      "sha256": "dddedfcfcd4d6b224c0406eb7104f8d31e70bfce239f652fdfaece159a6d3abd"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-furnace-placement-ghost.png",
+      "sha256": "9fa67236d32b6a33b784a497b405b4228e3a16072102b5ac8d175f60ad6a5078"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-ladder-placement-ghost.png",
+      "sha256": "3704c8d9dd2826389e774a918b5f13bc77fffd311fe2100b15e6cdc85f7804c0"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-barricade-rejected-on-ceiling.png",
+      "sha256": "0ebda8c33d115caf5d06b7de831d586894dbc5f7c01f833a9460dc89449118d8"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-furnace-ui-0.png",
+      "sha256": "b37f20909027771eb16b8d4463c5c58fec0cc6867403df8b5933b5a912f8e0f0"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-furnace-ui-1.png",
+      "sha256": "17dada96edbb1dc87b7c5802c27a2ec730d4a290e4b1f37ff274725b03c009a8"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-furnace-ui-2.png",
+      "sha256": "a73dab04f818af5087227d46c2760b75698718869089cd4ab52fd5571fa4ed24"
+    },
+    {
+      "path": "asset-import/mechanics-0.8.26/0826-furnace-ui-3.png",
+      "sha256": "ff870388819cc4b42ccde71c5f455b6b2af3f43f6e03e55480b7b2514beb4a50"
+    }
+  ],
+  "blueprintBuildDuringDraw": true,
+  "hammerManagementDuringDraw": true,
+  "healthDisplayThreshold": 0.8,
+  "toolPlaybackProfiles": {
+    "stone_hatchet": {
+      "repeatDelay": 0.9,
+      "attackSeconds": 0.9
+    },
+    "stone_pickaxe": {
+      "repeatDelay": 0.9,
+      "attackSeconds": 0.9
+    },
+    "metal_hatchet": {
+      "repeatDelay": 0.9,
+      "attackSeconds": 0.9
+    },
+    "metal_pickaxe": {
+      "repeatDelay": 1.5,
+      "attackSeconds": 1.5,
+      "deploySeconds": 1.0
+    },
+    "salvaged_icepick": {
+      "repeatDelay": 1.25,
+      "attackSeconds": 1.25
+    },
+    "salvaged_axe": {
+      "repeatDelay": 1.25,
+      "attackSeconds": 1.25
+    }
+  },
+  "blueprintNativeSkin": {
+    "file": "src/main/resources/assets/rustcraft/rust/weapons/building_plan.json",
+    "before": "8963c4da89a13f2582963c8c9d9a4c883bbb5a8c849252d25106ebfe2dcb74a6",
+    "after": "2482c665076cf8eec5b46d8278601bc453e77ffbfbef1cde3c3b4b2971de2a50",
+    "source": "assets/prefabs/tools/planner/model/v_building_planner.fbx",
+    "nativeMeshId": -4750967521667234610,
+    "nativeMeshBones": 13,
+    "verticesUnchanged": false,
+    "uvNormalsUnchanged": false,
+    "armsClipsUnchanged": true,
+    "paperScale": 0.55,
+    "handSpread": 0.045,
+    "verticesTrianglesUvNormals": "Original animated native mesh, matched vertex weights and 13 inverse bind poses",
+    "nativeVertexCount": 1100,
+    "nativeTriangleCount": 1526,
+    "idleRetarget": {
+      "scale": 1.953603,
+      "yawDegrees": 180,
+      "translation": [
+        0,
+        0.032312,
+        -0.014619
+      ],
+      "method": "Least-squares coordinate transform from original native idle skinned vertices to previously accepted static paper; maximum fit error below 0.000002 m",
+      "paperScaleAfterRetarget": 0.55
+    },
+    "verifiedIdleRetargetMaxErrorMetres": 1.211026066039178e-06,
+    "verifiedDeploySpans": [
+      0.7065017,
+      0.62041306,
+      0.73583305,
+      0.72559255,
+      0.72238106
+    ]
+  },
+  "triangleSurfaceAlignment": {
+    "version": "0.8.22",
+    "purpose": "Native triangle cap origin; existing raised posts and side meshes preserved",
+    "models": [
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/twig_floor_triangle.json",
+        "raw": "asset-import/raw-models/twig_floor_triangle.json",
+        "surfaceOffsetZ": -0.110517,
+        "vertices": 462,
+        "before": "560d727847d9c76c571562054e39df158ea9b369992fbd8fc4b56ed6a812d653",
+        "after": "f8cda75c6b4de7f97f041d854500a68049f623972de1e8e71e6cce0f07ea7fdc"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/twig_foundation_triangle.json",
+        "raw": "asset-import/raw-models/twig_floor_triangle.json",
+        "surfaceOffsetZ": -0.110517,
+        "vertices": 462,
+        "before": "a0fce4fb5944e292484899d60d277e7701fde80a5204b846c12b47f6d7efa691",
+        "after": "fba0a3c3499205ae1356b2a79eccaef8bb7c80744b84943213e61c1944575bfd"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/wood_floor_triangle.json",
+        "raw": "asset-import/raw-models/wood_floor_triangle.json",
+        "surfaceOffsetZ": -0.001916,
+        "vertices": 384,
+        "before": "ec196545dd3dab9719a7621ba4dc3abae5d102d49862cce6b1eb00c562884a71",
+        "after": "a82b5b4fc8f9938e2041b025fa5eed81f646330d4fd0fc717c565acc84508408"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/wood_foundation_triangle.json",
+        "raw": "asset-import/raw-models/wood_floor_triangle.json",
+        "surfaceOffsetZ": -0.001916,
+        "vertices": 384,
+        "before": "bd706cca091c16c9d7bf561b1aed5178915bf2cb6e6519bc3b19eec1172bc2c6",
+        "after": "4933a957c6119dc0fa809a5f320c2226b79cdb583b9ff815e65e0f0506a1bae8"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/stone_floor_triangle.json",
+        "raw": "asset-import/raw-models/stone_floor_triangle.json",
+        "surfaceOffsetZ": -0.0,
+        "vertices": 150,
+        "before": "181a6cf7edc47422ab70b47dba70067b2c9739caaab8e510829f51a472398d2f",
+        "after": "a0702c3be476d2c08cf276329dfb7d5b23a8e05a0c9395419502fc6ceebbbbac"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/stone_foundation_triangle.json",
+        "raw": "asset-import/raw-models/stone_floor_triangle.json",
+        "surfaceOffsetZ": -0.0,
+        "vertices": 150,
+        "before": "0bdb5f74358e4cf93769d974965d16237a0af8147e7fa19aabc1a2e20cedee83",
+        "after": "1b0c7e4ff75cc16e0ac25b697e5996ac4b4cfdf88d26880f3d8d37cad3dc29a7"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/metal_floor_triangle.json",
+        "raw": "asset-import/raw-models/metal_floor_triangle.json",
+        "surfaceOffsetZ": -5e-06,
+        "vertices": 354,
+        "before": "d1d2424359b649cf2b74db85fa808e7db7e6fa4c89b951fc384e829959f87aad",
+        "after": "05a53e10bc84dc19c74376c89d02dec4819b5a97cd2cf26db3ed2dcd9a41622e"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/metal_foundation_triangle.json",
+        "raw": "asset-import/raw-models/metal_floor_triangle.json",
+        "surfaceOffsetZ": -5e-06,
+        "vertices": 354,
+        "before": "9ef818f8a4304ce1de5121c2af27669f5d92ac29cd8005eead7d6fe83a2fac95",
+        "after": "cd84ffa806169a746ca015e3b3697384ad7bfb0019b6051dc9041a0e1f646ebe"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/armored_floor_triangle.json",
+        "raw": "asset-import/raw-models/armored_floor_triangle.json",
+        "surfaceOffsetZ": 2e-06,
+        "vertices": 270,
+        "before": "c93c0e08648bb948289b4347e6d1b87c08eec8c9327e49440f820c336dc24f83",
+        "after": "a38266e1bcba60f8fb77d9ee965860cd65dc1ea5098efd06dfbce283ed06f4f0"
+      },
+      {
+        "file": "src/main/resources/assets/rustcraft/rust/models/armored_foundation_triangle.json",
+        "raw": "asset-import/raw-models/armored_floor_triangle.json",
+        "surfaceOffsetZ": 2e-06,
+        "vertices": 270,
+        "before": "187496f76998832da3e3ea33038eab64e5bebcef4d98e6bc4c4e611c355740e8",
+        "after": "7f91c1983d3b03c47c177d0da1afdb68e7b37f3d322d98d73f8f862d3f77ea12"
+      }
+    ]
+  },
+  "bagScale": 0.9,
+  "deployableSizes": {
+    "furnace": {
+      "minimum": [
+        -0.4978456050157547,
+        0.0,
+        -0.5176493257177099
+      ],
+      "maximum": [
+        0.4978456050157547,
+        1.6001496684729348,
+        0.5176493257177099
+      ],
+      "span": [
+        0.9956912100315094,
+        1.6001496684729348,
+        1.0352986514354199
+      ]
+    },
+    "furnace_large": {
+      "minimum": [
+        -2.1608786151171397,
+        -1.99,
+        -2.1629534517955396
+      ],
+      "maximum": [
+        2.1608786151171397,
+        5.595357784876084,
+        2.1629534517955396
+      ],
+      "span": [
+        4.3217572302342795,
+        7.585357784876084,
+        4.325906903591079
+      ]
+    },
+    "wood_ladder": {
+      "minimum": [
+        -0.2863409033872045,
+        0.0,
+        -0.061813405405570565
+      ],
+      "maximum": [
+        0.2863409033872045,
+        3.207242248613506,
+        0.061813405405570565
+      ],
+      "span": [
+        0.572681806774409,
+        3.207242248613506,
+        0.12362681081114113
+      ]
+    }
+  },
+  "nativeServerSources": {
+    "StabilityEntity.cs": "4b8d552af7055a346c725e8ffa072834745d5e006dc5b965e31d776977f637a5",
+    "ConVar.Stability.cs": "e8e2fc5ead253547ada23041569400d457f66adb8e856ce64fc98917eb4fadc8",
+    "ConstructionSocket.cs": "7ae2a8472f646679ffbe1e6c3ac51076ab6915e562ef7c5cc57dcb44fdb42d2b",
+    "BaseOven.cs": "61ec8ed65afec90be621f6b4241d24c50dcf711e5e45994110913ddc6622f6ca",
+    "ItemModCookable.cs": "90e3a95f154d5d986d66da58c4b5024fad0ab955b7e4b2b3a458af0c0fafb50e",
+    "ItemModBurnable.cs": "d5b0dd58a4d1d35c4eacd6d8995a02dadcf03cf219500ebe9522dfaba12d2a63",
+    "BaseLadder.cs": "c5c1df659ca3828197872079900745a3c1d6d84e1a00fa7db961d2d4813ad176",
+    "Assembly-CSharp.dll": "ab3a3aab0113ca242a59ab634b6c1d342076da8d40506f5eb6833dfa6cfa80a4"
+  },
+  "stability": {
+    "collapseBelow": 0.05,
+    "accuracy": 0.001,
+    "strikesBeforeCollapse": 10,
+    "socketWeights": "native building-sockets.json",
+    "distanceRule": "closest to ground",
+    "saved": true
+  },
+  "furnaces": {
+    "normal": {
+      "health": 500,
+      "slots": 6,
+      "fuel": 1,
+      "inputs": 2,
+      "outputs": 3,
+      "smeltSpeed": 3
+    },
+    "large": {
+      "health": 1500,
+      "slots": 17,
+      "fuel": 2,
+      "inputs": 5,
+      "outputs": 10,
+      "smeltSpeed": 15,
+      "terrainOnly": true
+    },
+    "cookSeconds": {
+      "sulfurOre": 5,
+      "metalOre": 10,
+      "hqmOre": 20
+    },
+    "woodSeconds": 2,
+    "charcoalChance": 0.75,
+    "progressSurvivesReload": true,
+    "timedWholeStackLoot": true
+  },
+  "ladder": {
+    "health": 100,
+    "heightMetres": 3.213,
+    "nativeModel": true,
+    "actualClimbPassed": true,
+    "removedWithWall": true
+  },
+  "verified": [
+    "Actual client builds immediately during blueprint draw; server validates held item, legal socket, distance and same-tick replay.",
+    "Actual survival client jumps from half-wall top to ordinary full-height ceiling; full walls and overhead obstructions remain blocked in regression tests.",
+    "Barricades and large furnaces reject building foundations/floors; normal furnaces accept supported building floors.",
+    "Native weighted socket stability handles square and triangle floors, multiple supports, unsupported cycles, collapse and save/load.",
+    "Native normal/large furnace models, icons, sounds, recipes, slot categories and wood smelting; desired switch packets reject duplicates, stale menus and out-of-range operation.",
+    "Native collider meshes retain the large furnace arch openings for player bodies and projectiles; client selection refines broad boxes to native colliders.",
+    "Actual power-button clicks and delayed RMB output transfers work; furnace UI inspected at four window/GUI scales.",
+    "Actual client placement creates normal furnace and wall ladder, consumes items once, shows valid ghosts and red barricade ghost over a ceiling.",
+    "Actual survival client climbs the wooden ladder to the roof. Destroying its supporting wall removes it.",
+    "Dedicated regression checks retain movement, support demolition, silent HP changes, inventory, medicine and server combat checks."
+  ],
+  "limitations": [
+    "Collision meshes are rasterized into Minecraft collision boxes at 0.075 metre spacing.",
+    "Rust workbenches remain deferred at the user's explicit request."
+  ],
+  "userSaves": {
+    "path": "run/saves",
+    "usedByQA": false
+  },
+  "externalInstallationPerformed": false
+}

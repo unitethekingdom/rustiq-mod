@@ -1,0 +1,1340 @@
+{
+  "ak.fire": {
+    "sounds": [
+      {
+        "name": "rustcraft:weapons/ak_fire_1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:weapons/ak_fire_2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:weapons/ak_fire_3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "ak.reload": {
+    "sounds": [
+      {
+        "name": "rustcraft:weapons/ak_reload",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "ak.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/089_ak_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "sar.fire": {
+    "sounds": [
+      {
+        "name": "rustcraft:weapons/sar_fire_1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:weapons/sar_fire_2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:weapons/sar_fire_3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "sar.reload": {
+    "sounds": [
+      {
+        "name": "rustcraft:weapons/sar_reload",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "sar.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/089_sar_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "build.place": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/hammer-saw-1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/hammer-saw-2",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/hammer-saw-3",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.repair": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/0819_build_repair_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "build.rotate": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/hammer-saw-1",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.upgrade.twig": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/construction-upgrade-wood-01",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-wood-02",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-wood-03",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.demolish.twig": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/wood_gib-1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/wood_gib-2",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/wood_gib-3",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/wood_gib-4",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.upgrade.wood": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/construction-upgrade-wood-01",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-wood-02",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-wood-03",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.demolish.wood": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/wood_gib-1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/wood_gib-2",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/wood_gib-3",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/wood_gib-4",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.upgrade.stone": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/construction-upgrade-stone-01",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-stone-02",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-stone-03",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.demolish.stone": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/stone_gib-1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/stone_gib-2",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/stone_gib-3",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/stone_gib-4",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.upgrade.metal": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/construction-upgrade-metal-01",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-metal-02",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-metal-03",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.demolish.metal": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/metal_gib-1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/metal_gib-2",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/metal_gib-3",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/metal_gib-4",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.upgrade.armored": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/construction-upgrade-armored-01",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-armored-02",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/construction-upgrade-armored-03",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "build.demolish.armored": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/metal_gib-1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/metal_gib-2",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/metal_gib-3",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/metal_gib-4",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "lock.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/lock-code-deploy",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "lock.lock": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/keylock-lock",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "lock.unlock": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/keylock-unlock",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "lock.denied": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/lock-code-shock",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "door.open.wood": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/door-open-wood",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "door.close.wood": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/door-close-wood",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "door.open.metal": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/door-open-metal",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "door.close.metal": {
+    "sounds": [
+      {
+        "name": "rustcraft:building/door-close-metal-1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "rustcraft:building/door-close-metal-2",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "raid.rocket.explode": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/rocket_explosion-001",
+        "attenuation_distance": 96
+      },
+      {
+        "name": "rustcraft:raid/rocket_explosion-002",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "raid.c4.explode": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/c4-explosion-1",
+        "attenuation_distance": 96
+      },
+      {
+        "name": "rustcraft:raid/c4-explosion-2",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "raid.satchel.explode": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/satchel-charge-explosion-001",
+        "attenuation_distance": 96
+      },
+      {
+        "name": "rustcraft:raid/satchel-charge-explosion-002",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "raid.c4.beep": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/c4-beep-confirmed",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "raid.satchel.fuse": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/beancan-grenade-fuse",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "raid.c4.place": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/c4-stick",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "raid.launch": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/fire",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "raid.reload": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/rocket-launcher-reload-insert-rocket-01",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "ui.open": {
+    "sounds": [
+      {
+        "name": "rustcraft:ui/piemenu_open",
+        "stream": false
+      }
+    ]
+  },
+  "ui.close": {
+    "sounds": [
+      {
+        "name": "rustcraft:ui/piemenu_cancel",
+        "stream": false
+      }
+    ]
+  },
+  "ui.select": {
+    "sounds": [
+      {
+        "name": "rustcraft:ui/piemenu_select",
+        "stream": false
+      }
+    ]
+  },
+  "ui.hover": {
+    "sounds": [
+      {
+        "name": "rustcraft:ui/piemenu_selectionchange",
+        "stream": false
+      }
+    ]
+  },
+  "ui.pickup": {
+    "sounds": [
+      {
+        "name": "rustcraft:ui/ui-pickup-wood-light-1",
+        "stream": false
+      },
+      {
+        "name": "rustcraft:ui/ui-pickup-metal-sheet-001",
+        "stream": false
+      },
+      {
+        "name": "rustcraft:ui/ui-pickup-cloth-2",
+        "stream": false
+      }
+    ]
+  },
+  "ui.drop": {
+    "sounds": [
+      {
+        "name": "rustcraft:ui/ui-drop-wood-light-1",
+        "stream": false
+      },
+      {
+        "name": "rustcraft:ui/ui-drop-metal-sheet-001",
+        "stream": false
+      },
+      {
+        "name": "rustcraft:ui/ui-drop-cloth-2",
+        "stream": false
+      }
+    ]
+  },
+  "ui.music.menu": {
+    "sounds": [
+      {
+        "name": "rustcraft:ui/rust9-2",
+        "stream": true
+      }
+    ]
+  },
+  "revolver.fire": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/revolver_fire_1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:expansion/revolver_fire_2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:expansion/revolver_fire_3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "revolver.reload": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/revolver_reload_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "revolver.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/revolver_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "revolver.dry": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/revolver_dry_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "thompson.fire": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/thompson_fire_1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:expansion/thompson_fire_2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:expansion/thompson_fire_3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "thompson.reload": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/thompson_reload_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "thompson.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/089_thompson_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "thompson.dry": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/thompson_dry_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "bow.fire": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/bow_fire_1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:expansion/bow_fire_2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:expansion/bow_fire_3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "bow.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/bow_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "crossbow.fire": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/crossbow_fire_1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:expansion/crossbow_fire_2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "rustcraft:expansion/crossbow_fire_3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "crossbow.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/crossbow_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "bow.draw": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/bow_draw_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "bow.cancel": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/bow_cancel_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "bow.reload": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/bow_reload_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "bow.dry": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/bow_dry_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "crossbow.reload": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/crossbow_reload_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "crossbow.dry": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/crossbow_dry_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "nailgun.fire": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/nailgun_fire_1",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "nailgun.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/nailgun_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "nailgun.dry": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/nailgun_dry_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "nailgun.reload": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/nailgun_reload_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "stone_hatchet.attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/stone_hatchet_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "stone_hatchet.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/stone_hatchet_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "stone_hatchet.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/stone_hatchet_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "stone_pickaxe.attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/stone_hatchet_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "stone_pickaxe.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/stone_hatchet_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "stone_pickaxe.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/stone_hatchet_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "metal_hatchet.attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/metal_hatchet_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "metal_hatchet.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/metal_hatchet_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "metal_hatchet.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/metal_hatchet_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "metal_pickaxe.attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/metal_pickaxe_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "metal_pickaxe.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/metal_pickaxe_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "metal_pickaxe.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/metal_pickaxe_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "salvaged_icepick.attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/salvaged_icepick_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "salvaged_icepick.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/salvaged_icepick_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "salvaged_icepick.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/salvaged_icepick_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "salvaged_axe.attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/salvaged_axe_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "salvaged_axe.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/salvaged_axe_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "salvaged_axe.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/salvaged_axe_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rock.attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rock_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rock.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rock_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rock.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rock_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rust_torch.attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rust_torch_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rust_torch.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rust_torch_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rust_torch.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rust_torch_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rust_torch.ignite": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rust_torch_ignite_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rust_torch.extinguish": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rust_torch_extinguish_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rust_torch.lit_attack": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rust_torch_lit_attack_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "rust_torch.burn": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/rust_torch_burn_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "ore.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/ore_hit_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "ore.bonus": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/ore_bonus_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "ore.fail": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/ore_fail_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "ore.break": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/ore_break_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "ak.dry": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/ak_dry_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "sar.dry": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/sar_dry_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "storage.small.open": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/small-wooden-box-open-001",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "rustcraft:raid/small-wooden-box-open-002",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "storage.small.close": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/small-wooden-box-close-001",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "rustcraft:raid/small-wooden-box-close-002",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "storage.small.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/small-wooden-box-deploy",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "storage.large.open": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/large-wood-box-open-001",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "rustcraft:raid/large-wood-box-open-002",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "storage.large.close": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/large-wood-box-close-001",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "storage.large.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/large-wood-box-deploy",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "raid.explosive.impact": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/explosive-ammo-close",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "combat.body": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/combat_body_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "rustcraft:expansion/combat_body_2",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "rustcraft:expansion/combat_body_3",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "rustcraft:expansion/combat_body_4",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "combat.head": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/combat_head_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "survival.bag.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/sleeping-bag-deploy",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "survival.barricade.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/barricade-wood-deploy",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "raid.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/0819_raid_deploy_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "loot.barrel.break": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/loot_barrel_break_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "rustcraft:expansion/loot_barrel_break_2",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "rustcraft:expansion/loot_barrel_break_3",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "loot.barrel.hit": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/loot_barrel_hit_1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "rustcraft:expansion/loot_barrel_hit_2",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.beancan.explode": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/beancan-grenade-explosion-001",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "rustcraft:raid/beancan-grenade-explosion-002",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "raid.beancan.bounce": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/beancan-grenade-bounce-1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "rustcraft:raid/beancan-grenade-bounce-2",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "rustcraft:raid/beancan-grenade-bounce-3",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.beancan.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/beancan-grenade-deploy",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.beancan.light": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/beancan-grenade-light-fuse",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.beancan.fuse": {
+    "sounds": [
+      {
+        "name": "rustcraft:raid/beancan-grenade-fuse",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "medical.syringe.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:medical/syringe-deploy-3p",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "medical.syringe.self": {
+    "sounds": [
+      {
+        "name": "rustcraft:medical/syringe-inject-self-3p",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "medical.syringe.other": {
+    "sounds": [
+      {
+        "name": "rustcraft:medical/syringe-inject-friend-3p",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "medical.bandage.deploy": {
+    "sounds": [
+      {
+        "name": "rustcraft:medical/bandage-deploy-3p",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "medical.bandage.self": {
+    "sounds": [
+      {
+        "name": "rustcraft:medical/bandage-3p",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "medical.bandage.other": {
+    "sounds": [
+      {
+        "name": "rustcraft:medical/bandage-other-3p",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.reload.start": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/0819_raid_reload_start_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.reload.open": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/0819_raid_reload_open_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.reload.insert": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/0819_raid_reload_insert_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.reload.close": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/0819_raid_reload_close_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "raid.reload.finish": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/0819_raid_reload_finish_1",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "furnace.ignite": {
+    "sounds": [
+      "rustcraft:deployables/furnace_furnace-ignite"
+    ]
+  },
+  "furnace.extinguish": {
+    "sounds": [
+      "rustcraft:deployables/furnace_furnace-extinguish"
+    ]
+  },
+  "furnace.open": {
+    "sounds": [
+      "rustcraft:deployables/furnace_furnace-open-002",
+      "rustcraft:deployables/furnace_furnace-open-001"
+    ]
+  },
+  "furnace.close": {
+    "sounds": [
+      "rustcraft:deployables/furnace_furnace-close-001",
+      "rustcraft:deployables/furnace_furnace-close-002"
+    ]
+  },
+  "furnace.deploy": {
+    "sounds": [
+      "rustcraft:deployables/furnace_furnace-deploy"
+    ]
+  },
+  "furnace_large.ignite": {
+    "sounds": [
+      "rustcraft:deployables/furnace_large_large-furnace-ignite"
+    ]
+  },
+  "furnace_large.extinguish": {
+    "sounds": [
+      "rustcraft:deployables/furnace_large_large-furnace-extinguish"
+    ]
+  },
+  "furnace_large.open": {
+    "sounds": [
+      "rustcraft:deployables/furnace_large_large-furnace-open-001",
+      "rustcraft:deployables/furnace_large_large-furnace-open-002"
+    ]
+  },
+  "furnace_large.close": {
+    "sounds": [
+      "rustcraft:deployables/furnace_large_large-furnace-close-002",
+      "rustcraft:deployables/furnace_large_large-furnace-close-001"
+    ]
+  },
+  "furnace_large.deploy": {
+    "sounds": [
+      "rustcraft:deployables/furnace_large_furnace-large-deploy"
+    ]
+  },
+  "furnace.loop": {
+    "sounds": [
+      {
+        "name": "rustcraft:deployables/furnace_loop",
+        "stream": true
+      }
+    ]
+  },
+  "furnace_large.loop": {
+    "sounds": [
+      {
+        "name": "rustcraft:deployables/furnace_large_loop",
+        "stream": true
+      }
+    ]
+  },
+  "raid.rocket.engine": {
+    "sounds": [
+      {
+        "name": "rustcraft:expansion/0827_raid_rocket_engine_1",
+        "attenuation_distance": 16
+      }
+    ]
+  }
+}

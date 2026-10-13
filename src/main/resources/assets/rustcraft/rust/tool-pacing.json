@@ -1,0 +1,27 @@
+{
+  "stone_hatchet": {
+    "repeatDelay": 0.9,
+    "attackSeconds": 0.9
+  },
+  "stone_pickaxe": {
+    "repeatDelay": 0.9,
+    "attackSeconds": 0.9
+  },
+  "metal_hatchet": {
+    "repeatDelay": 0.9,
+    "attackSeconds": 0.9
+  },
+  "metal_pickaxe": {
+    "repeatDelay": 1.5,
+    "attackSeconds": 1.5,
+    "deploySeconds": 1.0
+  },
+  "salvaged_icepick": {
+    "repeatDelay": 1.25,
+    "attackSeconds": 1.25
+  },
+  "salvaged_axe": {
+    "repeatDelay": 1.25,
+    "attackSeconds": 1.25
+  }
+}

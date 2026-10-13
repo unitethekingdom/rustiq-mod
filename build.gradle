@@ -1,0 +1,209 @@
+plugins {
+    id 'fabric-loom' version '1.10.5'
+}
+version = '0.8.29'
+group = 'local.rustcraft'
+base { archivesName = 'rustiq' }
+repositories { mavenCentral() }
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.19.5'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.17+1.21.1'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+loom {
+    splitEnvironmentSourceSets()
+    mods { rustcraft { sourceSet sourceSets.main; sourceSet sourceSets.client } }
+    runs {
+        localServer {server(); runDir 'server-local'; vmArg '-Drustiq.localServer=true'; vmArg '-Xmx2G'; programArg 'nogui'}
+        localClient1 {client(); runDir 'run'; vmArg '-Xmx3G'; programArgs '--username','RustiqPlayer1'}
+        localClient2 {client(); runDir 'run-client-2'; vmArg '-Xmx3G'; programArgs '--username','RustiqPlayer2'}
+        multiplayer0829Server {server(); runDir 'run-qa/server-0829'; vmArg '-Drustiq.localServer=true'; vmArg '-Drustiq.multiplayerQA=true'; vmArg '-Xmx2G'; programArg 'nogui'}
+        multiplayer0829Restore {server(); runDir 'run-qa/server-0829'; vmArg '-Drustiq.localServer=true'; vmArg '-Drustiq.multiplayerQA=true'; vmArg '-Drustiq.qaRestore=true'; vmArg '-Xmx1G'; programArg 'nogui'}
+        multiplayer0829A {client(); runDir 'run-qa/client-0829-a'; vmArg '-Drustiq.multiplayerQA=true'; vmArg '-Drustiq.qaRole=A'; vmArg '-Drustiq.serverAddress=127.0.0.1:25566'; vmArg '-Xmx2G'; programArgs '--username','RustiqQA_A'}
+        multiplayer0829B {client(); runDir 'run-qa/client-0829-b'; vmArg '-Drustiq.multiplayerQA=true'; vmArg '-Drustiq.qaRole=B'; vmArg '-Drustiq.serverAddress=127.0.0.1:25566'; vmArg '-Xmx2G'; programArgs '--username','RustiqQA_B'}
+        fixes0828Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes0828Smoke=true'; vmArg '-Xmx4G'}
+        dedicated0827Smoke {server(); runDir 'run-qa/dedicated-0827'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0827/report.xml'; vmArg '-Xmx2G'}
+        donor0827Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.donor0827Smoke=true'; vmArg '-Xmx4G'}
+        dedicated0826Smoke {server(); runDir 'run-qa/dedicated-0826'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0826/report.xml'; vmArg '-Xmx1G'}
+        mechanics0826Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.mechanics0826Smoke=true'; vmArg '-Xmx4G'}
+        client { vmArg '-Xmx3G' }
+        dedicated0825Smoke {server(); runDir 'run-qa/dedicated-0825'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0825/report.xml'; vmArg '-Xmx1G'}
+        movement0825Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.movement0825Smoke=true'; vmArg '-Xmx4G'}
+        dedicated0824Smoke {server(); runDir 'run-qa/dedicated-0824'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0824/report.xml'; vmArg '-Xmx1G'}
+        placement0824Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.placement0824Smoke=true'; vmArg '-Xmx4G'}
+        placement0823Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.placement0823Smoke=true'; vmArg '-Xmx4G'}
+        dedicated0823Smoke {server(); runDir 'run-qa/dedicated-0823'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0823/report.xml'; vmArg '-Xmx1G'}
+        placement0822Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.placement0822Smoke=true'; vmArg '-Xmx4G'}
+        dedicated0822Smoke {server(); runDir 'run-qa/dedicated-0822'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0822/report.xml'; vmArg '-Xmx1G'}
+        tools0821Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.tools0821Smoke=true'; vmArg '-Xmx4G'}
+        dedicated0821Smoke {server(); runDir 'run-qa/dedicated-0821'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0821/report.xml'; vmArg '-Xmx1G'}
+        fixes0820Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes0820Smoke=true'; vmArg '-Xmx4G'}
+        dedicated0820Smoke {server(); runDir 'run-qa/dedicated-0820'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0820/report.xml'; vmArg '-Xmx1G'}
+        fixes0819Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes0819Smoke=true'; vmArg '-Xmx4G'}
+        dedicated0819Smoke {server(); runDir 'run-qa/dedicated-0819'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-0819/report.xml'; vmArg '-Xmx2G'}
+        animations0818Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.animations0818Smoke=true'; vmArg '-Xmx4G'}
+        icons0817Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.icons0817Smoke=true'; vmArg '-Xmx4G'}
+        menu0816Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.menu0816Smoke=true'; vmArg '-Xmx4G'}
+        menu0815Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.menu0815Smoke=true'; vmArg '-Xmx4G'}
+        storageSmoke { client(); name 'Rustcraft storage, raid, interaction verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.storageSmoke=true'; vmArg '-Xmx3G' }
+        expansionSmoke { client(); name 'Rustcraft weapons and mining verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.expansionSmoke=true'; vmArg '-Xmx4G' }
+        fixesSmoke { client(); name 'Rustcraft reported defects verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixesSmoke=true'; vmArg '-Xmx3G' }
+        viewSmoke { client(); name 'Rustcraft viewmodel and layout verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.viewSmoke=true'; vmArg '-Xmx3G' }
+        survivalSmoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.survivalSmoke=true'; vmArg '-Xmx3G'}
+        hud0810Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes0810Smoke=true'; vmArg '-Drustcraft.hud0810Only=true'; vmArg '-Xmx4G'}
+        fixes0810Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes0810Smoke=true'; vmArg '-Xmx4G'}
+        fixes0813Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes0813Smoke=true'; vmArg '-Xmx4G'}
+        fixes0812Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes0812Smoke=true'; vmArg '-Xmx4G'}
+        fixes0811Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes0811Smoke=true'; vmArg '-Xmx4G'}
+        fixes089Smoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.fixes089Smoke=true'; vmArg '-Xmx4G'}
+        dedicatedSurvivalSmoke {server(); runDir 'run-qa/dedicated-088'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-088/report.xml'; vmArg '-Xmx2G'}
+        dedicatedCombatSmoke { server(); runDir 'run-qa/dedicated-087'; vmArg '-Dfabric-api.gametest'; vmArg '-Dfabric-api.gametest.report-file=D:/rust-in-minecraft/run-qa/dedicated-087/report.xml'; vmArg '-Xmx2G' }
+        viewUiSmoke { client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.viewSmoke=true'; vmArg '-Drustcraft.viewUiOnly=true'; vmArg '-Xmx3G' }
+        launcherSmoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.combatSmoke=true'; vmArg '-Drustcraft.launcherOnly=true'; vmArg '-Xmx3G'}
+        combatDebug { client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.combatSmoke=true'; vmArg '-Drustcraft.combatOnly=true'; vmArg '-Xmx3G' }
+        combatSmoke { client(); name 'Rustcraft multiplayer combat and new UI verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.combatSmoke=true'; vmArg '-Xmx3G' }
+        allWeaponSmoke { client(); name 'Rustcraft all weapon view verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.viewSmoke=true'; vmArg '-Drustcraft.allViewsOnly=true'; vmArg '-Xmx3G' }
+        adjustedWeaponSmoke {client(); runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.viewSmoke=true'; vmArg '-Drustcraft.allViewsOnly=true'; vmArg '-Drustcraft.adjustedViewsOnly=true'; vmArg '-Xmx3G'}
+        rifleSmoke { client(); name 'Rustcraft rifle visual verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.viewSmoke=true'; vmArg '-Drustcraft.rifleOnly=true'; vmArg '-Xmx3G' }
+        archerySmoke { client(); name 'Rustcraft bow and crossbow visual verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.viewSmoke=true'; vmArg '-Drustcraft.archeryOnly=true'; vmArg '-Xmx3G' }
+        smoke { client(); name 'Rustcraft smoke test'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Xmx3G' }
+        nativeSmoke { client(); name 'Rustcraft door render verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.nativeSmoke=true'; vmArg '-Xmx3G' }
+        raidSmoke { client(); name 'Rustcraft raid and UI verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.raidSmoke=true'; vmArg '-Xmx3G' }
+        migrationSmoke { client(); name 'Rustcraft saved-world verification'; runDir 'run-qa'; vmArg '-Drustcraft.smoke=true'; vmArg '-Drustcraft.migrationSmoke=true'; vmArg '-Xmx3G' }
+    }
+}
+tasks.named('runMigrationSmoke') {
+    doLast {
+        def log = file('run-qa/logs/latest.log').text
+        if (!log.contains('RUSTCRAFT_MIGRATION_QA_OK') || log.contains('Rustcraft QA:') || log.contains('Original model unavailable')) throw new GradleException('Saved-world migration verification failed')
+    }
+}
+tasks.named('runNativeSmoke') {
+    doLast {
+        def log = file('run-qa/logs/latest.log').text
+        if (!log.contains('RUSTCRAFT_DOUBLE_DOORS_QA_OK') || !log.contains('RUSTCRAFT_ENCLOSED_DOORS_QA_OK') || !log.contains('RUSTCRAFT_DOOR_UI_QA_OK') || !log.contains('RUSTCRAFT_DOOR_CLIENT_PERF_QA_OK') || log.contains('Rustcraft QA:') || log.contains('Original addon unavailable')) throw new GradleException('Door render verification failed')
+    }
+}
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand version: project.version }
+}
+tasks.named('runRaidSmoke') {
+    doLast {
+        def log = file('run-qa/logs/latest.log').text
+        if (!log.contains('RUSTCRAFT_RAID_SYSTEM_QA_OK') || !log.contains('RUSTCRAFT_RAID_UI_QA_OK') || !log.contains('RUSTCRAFT_MENU_QA_OK') || !log.contains('RUSTCRAFT_INVENTORY_MODE_QA_OK') || !log.contains('RUSTCRAFT_NATIVE_RECIPES_QA_OK') || !log.contains('RUSTCRAFT_BUILD_SOCKETS_QA_OK') || log.contains('Rustcraft QA:')) throw new GradleException('Raid/UI verification failed')
+    }
+}
+tasks.named('runExpansionSmoke') {
+    doLast {
+        def log = file('run-qa/logs/latest.log').text
+        if (!log.contains('RUSTCRAFT_EXPANSION_SERVER_QA_OK') || !log.contains('RUSTCRAFT_EXPANSION_CLIENT_QA_OK') || !log.contains('RUSTCRAFT_MINING_QA_OK') || log.contains('Rustcraft QA:') || log.contains('Original weapon unavailable') || log.contains('Original addon unavailable')) throw new GradleException('Weapon and mining verification failed')
+    }
+}
+tasks.named('runViewSmoke') {
+    doLast {
+        def log = file('run-qa/logs/latest.log').text
+        if (!log.contains('RUSTCRAFT_VIEW_UI_QA_OK') || !log.contains('RUSTCRAFT_BOW_REDRAW_QA_OK') || !log.contains('RUSTCRAFT_MUZZLE_QA_OK') || log.contains('Rustcraft QA:')) throw new GradleException('Viewmodel/UI verification failed')
+    }
+}
+tasks.named('runRifleSmoke') { doLast { def log = file('run-qa/logs/latest.log').text; if (!log.contains('RUSTCRAFT_RIFLE_VIEW_QA_OK') || log.contains('Rustcraft QA:') || log.contains('Error executing task')) throw new GradleException('Rifle visual verification failed') } }
+
+tasks.named('runArcherySmoke') {
+    doLast {
+        def log = file('run-qa/logs/latest.log').text
+        if (!log.contains('RUSTCRAFT_ARCHERY_QA_OK') || !log.contains('RUSTCRAFT_BOW_REDRAW_QA_OK') || !log.contains('RUSTCRAFT_ARCHERY_CANCEL_QA_OK') || log.contains('Rustcraft QA:') || log.contains('Error executing task on Server')) throw new GradleException('Archery visual verification failed')
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
+test { useJUnitPlatform() }
+java { withSourcesJar() }
+
+def prepareRustiqServer = { String directory, int port ->
+    def dir = file(directory); dir.mkdirs()
+    def props = new File(dir, 'server.properties')
+    if (!props.exists()) props.setText('''server-ip=127.0.0.1
+server-port=PORT
+online-mode=false
+enforce-secure-profile=false
+motd=Rustiq Local Test
+level-name=world
+level-type=minecraft:flat
+generator-settings={"layers":[{"block":"minecraft:bedrock","height":1},{"block":"minecraft:dirt","height":62},{"block":"minecraft:grass_block","height":1}],"biome":"minecraft:plains","features":false,"lakes":false,"structure_overrides":[]}
+generate-structures=false
+gamemode=survival
+difficulty=normal
+pvp=true
+spawn-protection=0
+spawn-monsters=false
+spawn-animals=false
+spawn-npcs=false
+allow-nether=false
+max-players=16
+view-distance=6
+simulation-distance=4
+sync-chunk-writes=true
+enable-command-block=false
+enable-rcon=false
+enable-query=false
+max-tick-time=60000
+network-compression-threshold=512
+'''.replace('PORT', port.toString()), 'UTF-8')
+    def eula = new File(dir, 'eula.txt'); if (!eula.exists()) eula.setText('eula=true\n', 'UTF-8')
+}
+tasks.register('prepareLocalServer') { doLast { prepareRustiqServer('server-local', 25565) } }
+tasks.register('prepareMultiplayer0829Server') { doLast { prepareRustiqServer('run-qa/server-0829', 25566) } }
+tasks.named('runLocalServer') { dependsOn 'prepareLocalServer'; standardInput = System.in }
+tasks.named('runMultiplayer0829Server') { dependsOn 'prepareMultiplayer0829Server' }
+// The source archive contains code; bundled native media belongs in the runtime JAR.
+// Remapping hundreds of MB of media as sources can exhaust Loom's worker heap.
+tasks.named('sourcesJar') { exclude 'assets/**'; exclude 'data/**' }
+tasks.named('runSmoke') {
+    doLast {
+        def log = file('run-qa/logs/latest.log').text
+        if (!log.contains('RUSTCRAFT_QA_OK') || !log.contains('RUSTCRAFT_PREVIEW_QA_OK') || !log.contains('RUSTCRAFT_WEAPONS_QA_OK') || !log.contains('RUSTCRAFT_GUN_INPUT_QA_OK') || !log.contains('RUSTCRAFT_RADIAL_QA_OK') || !log.contains('RUSTCRAFT_JUMP_QA_OK') || !log.contains('RUSTCRAFT_CROUCH_QA_OK') || !log.contains('RUSTCRAFT_DOUBLE_DOORS_QA_OK') || !log.contains('RUSTCRAFT_DOORS_QA_OK') || !log.contains('RUSTCRAFT_RAID_QA_OK') || !log.contains('RUSTCRAFT_ENCLOSED_DOORS_QA_OK') || !log.contains('RUSTCRAFT_DOOR_UI_QA_OK') || !log.contains('RUSTCRAFT_DOOR_CLIENT_PERF_QA_OK') || log.contains('Rustcraft QA:') || log.contains('Original model unavailable')) {
+            throw new GradleException('Rustcraft in-game verification failed; inspect run-qa/logs/latest.log')
+        }
+    }
+}
+
+tasks.named('runFixesSmoke') { doLast { def log = file('run-qa/logs/latest.log').text; if (!log.contains('RUSTCRAFT_REPORTED_FIXES_QA_OK') || log.contains('Rustcraft QA:') || log.contains('Error executing task')) throw new GradleException('Reported fixes verification failed') } }
+
+tasks.named('runStorageSmoke') { doLast { def log = file('run-qa/logs/latest.log').text; if (!log.contains('RUSTCRAFT_STORAGE_SERVER_QA_OK') || !log.contains('RUSTCRAFT_STORAGE_UI_QA_OK') || !log.contains('RUSTCRAFT_QUEUE_INPUT_QA_OK') || !log.contains('RUSTCRAFT_EXPLOSIVE_AMMO_QA_OK') || !log.contains('RUSTCRAFT_FREELOOK_QA_OK') || log.contains('Rustcraft QA:') || log.contains('Error executing task')) throw new GradleException('Storage and interaction verification failed') } }
+
+tasks.named('runCombatSmoke') {doLast {def log=file('run-qa/logs/latest.log').text;if(!log.contains('RUSTCRAFT_COMBAT_SERVER_QA_OK')||!log.contains('RUSTCRAFT_NEW_UI_QA_OK')||!log.contains('RUSTCRAFT_WOUNDED_UI_QA_OK')||log.contains('Rustcraft QA:')||log.contains('Error executing task'))throw new GradleException('Multiplayer combat and UI verification failed')}}
+tasks.named('runAllWeaponSmoke') {doLast {def log=file('run-qa/logs/latest.log').text;if(!log.contains('RUSTCRAFT_ALL_WEAPON_VIEW_QA_OK')||log.contains('Rustcraft QA:')||log.contains('Error executing task'))throw new GradleException('All weapon visual verification failed')}}
+
+tasks.named('runDedicatedCombatSmoke') {doLast {def log=file('run-qa/dedicated-087/logs/latest.log').text;if(!log.contains('RUSTCRAFT_DEDICATED_COMBAT_QA_OK')||log.contains('Rustcraft QA:'))throw new GradleException('Headless multiplayer verification failed')}}
+tasks.named('runViewUiSmoke') {doLast {def log=file('run-qa/logs/latest.log').text;if(!log.contains('RUSTCRAFT_VIEW_UI_QA_OK')||log.contains('Rustcraft QA:'))throw new GradleException('Inventory/craft visual verification failed')}}
+
+tasks.named("runDedicatedSurvivalSmoke") {doLast {def log=file("run-qa/dedicated-088/logs/latest.log").text;if(!log.contains("RUSTCRAFT_DEDICATED_SURVIVAL_QA_OK")||log.contains("Rustcraft QA:"))throw new GradleException("Survival server verification failed")}}
+
+tasks.named("runSurvivalSmoke") {doLast {def log=file("run-qa/logs/latest.log").text;if(!log.contains("RUSTCRAFT_SURVIVAL_CLIENT_QA_OK")||log.contains("Rustcraft QA:")||log.contains("Original addon unavailable")||log.contains("Rust menu metadata unavailable"))throw new GradleException("Survival client verification failed")}}
+
+tasks.named("runLauncherSmoke") {doLast {def log=file("run-qa/logs/latest.log").text;if(!log.contains("RUSTCRAFT_LAUNCHER_VIEW_QA_OK")||log.contains("Rustcraft QA:")||log.contains("Error executing task"))throw new GradleException("Launcher visual verification failed")}}
+
+tasks.named("runFixes089Smoke") {doLast {def log=file("run-qa/logs/latest.log").text;if(!log.contains("RUSTCRAFT_089_INPUT_UI_QA_OK")||!log.contains("RUSTCRAFT_089_WORLD_VISUAL_QA_OK")||log.contains("Rustcraft QA:")||log.contains("Original addon unavailable")||log.contains("Original model unavailable"))throw new GradleException("QA089 world/input/UI verification failed")}}
+
+tasks.named('runFixes0810Smoke') { doLast { def log=file('run-qa/logs/latest.log').text; if (!log.contains('RUSTCRAFT_0810_QA_OK') || log.contains('Rustcraft QA:')) throw new GradleException('Hover loot and placement regression verification failed') } }
+
+tasks.named('runHud0810Smoke') { doLast { def log=file('run-qa/logs/latest.log').text; if (!log.contains('RUSTCRAFT_HUD_0810_QA_OK') || log.contains('Rustcraft QA:')) throw new GradleException('HUD verification failed') } }
+tasks.named('runFixes0811Smoke') { doLast { def log=file('run-qa/logs/latest.log').text; if (!log.contains('RUSTCRAFT_0811_CLIENT_QA_OK') || log.contains('Rustcraft QA:')) throw new GradleException('Movement and inventory regression verification failed') } }
+
+tasks.named('runFixes0812Smoke') {doLast {def log=file('run-qa/logs/latest.log').text;if(!log.contains('RUSTCRAFT_0812_CLIENT_QA_OK')||log.contains('Rustcraft QA:'))throw new GradleException('Ground loot, equip and grenade QA failed')}}
+
+tasks.named('runMenu0815Smoke') {doLast {def log=file('run-qa/logs/latest.log').text;if(!log.contains('RUSTIQ_MENU_0815_QA_OK')||log.contains('Rustcraft QA:'))throw new GradleException('Rustiq menus verification failed')}}
+
+tasks.named('runMovement0825Smoke') { doLast { def log = file('run-qa/logs/latest.log').text; if (!log.contains('RUSTIQ_MOVEMENT_0825_CLIENT_QA_OK') || log.contains('Rustiq QA:') || log.contains('Error executing task on Server')) throw new GradleException('Movement 0825 client QA failed') } }
+
+
+tasks.named("runDonor0827Smoke") {doLast {def log=file("run-qa/logs/latest.log").text;if(!log.contains("RUSTIQ_DONOR_0827_CLIENT_QA_OK")||log.contains("Rustiq QA:")||log.contains("Missing particle sprites")||log.contains("Original weapon unavailable")||log.contains("Error executing task"))throw new GradleException("Donor 0827 client verification failed")}}
+tasks.named("runDedicated0827Smoke") {doLast {def log=file("run-qa/dedicated-0827/logs/latest.log").text;for(def marker:["PARTS","ROCKET","BLUEPRINT"])if(!log.contains("RUSTIQ_DONOR_0827_${marker}_QA_OK"))throw new GradleException("Donor 0827 server verification failed: ${marker}")}}
+
+tasks.named("runFixes0828Smoke") {doLast {def log=file("run-qa/logs/latest.log").text;if(!log.contains("RUSTIQ_FIXES_0828_CLIENT_QA_OK")||log.contains("Rustiq QA:")||log.contains("Error executing task"))throw new GradleException("Placement/pickup/ladder client verification failed")}}
+
+tasks.named('runMultiplayer0829Server') {doLast {def log=file('run-qa/server-0829/logs/latest.log').text;if(!log.contains('RUSTIQ_TEAMS_0829_MULTIPLAYER_QA_OK')||log.contains('Rustiq network QA: failure'))throw new GradleException('Two-client server verification failed')}}
+tasks.named('runMultiplayer0829Restore') {doLast {def log=file('run-qa/server-0829/logs/latest.log').text;if(!log.contains('RUSTIQ_TEAMS_0829_RESTART_QA_OK')||log.contains('Rustiq network QA: failure'))throw new GradleException('Team restart verification failed')}}
+['A','B'].each { role -> tasks.named("runMultiplayer0829${role}") {doLast {def log=file("run-qa/client-0829-${role.toLowerCase()}/logs/latest.log").text;if(!log.contains("RUSTIQ_TEAMS_0829_CLIENT_${role}_QA_OK")||log.contains('Rustiq network client QA: failed'))throw new GradleException("Network client ${role} verification failed")}} }

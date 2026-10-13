@@ -1,0 +1,50 @@
+{
+  "rocket_launcher": {
+    "offset": [
+      0.05000000074505806,
+      -0.17000000178813934,
+      0.14699999290704735
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      0.4899999833106996
+    ],
+    "aim": [
+      0.03597090967699072,
+      0.08336253420065637,
+      0.3403561035464766
+    ],
+    "source": "assets/prefabs/weapons/rocketlauncher/rocket_launcher.viewmodel.prefab",
+    "zoom": 1.25,
+    "barrel_forward": [
+      -0.004931375292937401,
+      0.009956560269977646,
+      0.48996993198053806
+    ],
+    "barrel_up": [
+      0.123123577168,
+      0.992348012556,
+      -0.004544160894626797
+    ]
+  },
+  "building_plan": {
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      0.699999988079071
+    ],
+    "aim": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "assets/prefabs/tools/planner/building_planner.viewmodel.prefab",
+    "zoom": 1
+  }
+}

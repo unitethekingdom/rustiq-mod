@@ -1,0 +1,4 @@
+package local.rustcraft.combat;
+import local.rustcraft.Rustcraft;import net.minecraft.network.RegistryByteBuf;import net.minecraft.network.codec.PacketCodec;import net.minecraft.network.packet.CustomPayload;
+public record CombatVisual(int kind,double x,double y,double z,double ex,double ey,double ez) implements CustomPayload {
+ public static final Id<CombatVisual> ID=new Id<>(Rustcraft.id("combat_visual"));public static final PacketCodec<RegistryByteBuf,CombatVisual> CODEC=PacketCodec.of((p,b)->{b.writeVarInt(p.kind);b.writeDouble(p.x);b.writeDouble(p.y);b.writeDouble(p.z);b.writeDouble(p.ex);b.writeDouble(p.ey);b.writeDouble(p.ez);},b->new CombatVisual(b.readVarInt(),b.readDouble(),b.readDouble(),b.readDouble(),b.readDouble(),b.readDouble(),b.readDouble()));public Id<? extends CustomPayload> getId(){return ID;}}

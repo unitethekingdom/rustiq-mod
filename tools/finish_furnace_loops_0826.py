@@ -1,0 +1,6 @@
+from pathlib import Path
+import json,hashlib,wave,subprocess,imageio_ffmpeg
+R=Path(__file__).resolve().parents[1];D=R/'src/main/resources/assets/rustcraft';proof=json.loads((R/'asset-import/furnace-audio-0826-provenance.json').read_text(encoding='utf8'));sounds=json.loads((D/'sounds.json').read_text(encoding='utf8'));rows=json.loads((R/'asset-import/audio-inventory.json').read_text(encoding='utf8'))
+for key,name in [('furnace','furnace-loop'),('furnace_large','large-furnace-loop')]:
+ wav=R/'asset-import/native-server-tools'/(name+'.wav');out=D/'sounds/deployables'/(key+'_loop.ogg');subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(),'-y','-i',str(wav),'-ac','1','-c:a','libvorbis',str(out)],check=True,capture_output=True);w=wave.open(str(wav));seconds=w.getnframes()/w.getframerate();w.close();sounds[key+'.loop']={'sounds':[{'name':'rustcraft:deployables/'+key+'_loop','stream':True}]};row=next(r for r in rows if r['name']==name);proof.append({'output':out.relative_to(R).as_posix(),'source':row['path'],'sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'seconds':seconds,'decoder':'vgmstream r2117, original FSB5 Vorbis'})
+(D/'sounds.json').write_text(json.dumps(sounds,indent=2),encoding='utf8');(R/'asset-import/furnace-audio-0826-provenance.json').write_text(json.dumps(proof,indent=2),encoding='utf8')

@@ -1,0 +1,22 @@
+from pathlib import Path
+import re
+R=Path(__file__).resolve().parents[1];S=Path('D:/VADYM-RUST-MC/mod/src/client/java/local/rustak/client');D=R/'src/client/java/local/rustcraft/client/donor';D.mkdir(exist_ok=True)
+replacements={'package local.rustak.client;':'package local.rustcraft.client.donor;','local.rustak.RustAk':'local.rustcraft.Rustcraft','local.rustak.RocketEntity':'local.rustcraft.raid.RaidEntity','local.rustak.building.Obb':'local.rustcraft.donor.building.Obb','net.minecraft.client.Minecraft':'net.minecraft.client.MinecraftClient','net.minecraft.client.multiplayer.ClientLevel':'net.minecraft.client.world.ClientWorld','net.minecraft.util.Mth':'net.minecraft.util.math.MathHelper','net.minecraft.util.RandomSource':'net.minecraft.util.math.random.Random','net.minecraft.world.phys.Vec3':'net.minecraft.util.math.Vec3d','net.minecraft.client.particle.SingleQuadParticle':'net.minecraft.client.particle.SpriteBillboardParticle','net.minecraft.client.renderer.LightTexture':'net.minecraft.client.render.LightmapTextureManager','net.minecraft.client.renderer.texture.TextureAtlasSprite':'net.minecraft.client.texture.Sprite'}
+for name in ['FxDef','FxManager','RustParticle']:
+ s=(S/(name+'.java')).read_text(encoding='utf8')
+ for a,b in replacements.items():s=s.replace(a,b)
+ for a,b in {'Minecraft':'MinecraftClient','ClientLevel':'ClientWorld','Mth':'MathHelper','RandomSource':'Random','Vec3':'Vec3d','RustAk':'Rustcraft','RocketEntity':'RaidEntity','SingleQuadParticle':'SpriteBillboardParticle','LightTexture':'LightmapTextureManager','TextureAtlasSprite':'Sprite'}.items():s=re.sub(r'\b'+a+r'\b',b,s)
+ s=s.replace('MinecraftClient.getInstance().level','MinecraftClient.getInstance().world').replace('mc.level','mc.world').replace('mc.isPaused()','mc.isPaused()').replace('.particleEngine.add(','.particleManager.addParticle(').replace('.getDeltaMovement()','.getVelocity()').replace('.position()','.getPos()').replace('.lengthSqr()','.lengthSquared()').replace('.distanceToSqr(','.squaredDistanceTo(').replace('.scale(','.multiply(').replace('.cross(','.crossProduct(').replace('.dot(','.dotProduct(')
+ s=s.replace('MathHelper.lerp(', 'MathHelper.lerp(').replace('Rustcraft.id("fx/','Rustcraft.id("donor/fx/')
+ s=s.replace('MinecraftClient.getInstance().getResourceManager().open(Rustcraft.id("donor/fx/" + name + ".json"))','MinecraftClient.getInstance().getResourceManager().getResource(Rustcraft.id("donor/fx/" + name + ".json")).orElseThrow().getInputStream()')
+ if name=='FxManager':
+  s=s.replace('static final Map<String, FabricSpriteProvider> SPRITES','public static final Map<String, FabricSpriteProvider> SPRITES').replace('static void rocketTick(','public static void rocketTick(').replace('static void tick(','public static void tick(')
+  s=s.replace('MinecraftClient.getInstance().getSoundManager().play(new RocketSound(rocket));','// Engine loop is bound by Rustiq to the synchronized projectile.')
+ if name=='RustParticle':
+  for a,b in {'xo':'prevPosX','yo':'prevPosY','zo':'prevPosZ','roll':'angle','oRoll':'prevAngle','hasPhysics':'collidesWithWorld','friction':'velocityMultiplier','lifetime':'maxAge','quadSize':'scale','rCol':'red','gCol':'green','bCol':'blue'}.items():s=re.sub(r'\b'+a+r'\b',b,s)
+  s=s.replace('super(level, at.x, at.y, at.z, frames.get(0));','super(level, at.x, at.y, at.z);setSprite(frames.get(0));')
+  s=s.replace('super.remove();','super.markDead();').replace('public void remove()','public void markDead()').replace('remove();','markDead();').replace('public float getQuadSize(', 'public float getSize(').replace('protected int getLightColor(', 'public int getBrightness(').replace('super.getLightColor(', 'super.getBrightness(')
+  s=s.replace('LightmapTextureManager.pack(15, 15)','LightmapTextureManager.MAX_LIGHT_COORDINATE').replace('LightmapTextureManager.pack(', 'LightmapTextureManager.pack(').replace('LightmapTextureManager.block(world)','LightmapTextureManager.getBlockLightCoordinates(world)').replace('LightmapTextureManager.sky(world)','LightmapTextureManager.getSkyLightCoordinates(world)')
+  s=s.replace('protected Layer getLayer() {\n\t\treturn Layer.TRANSLUCENT;','public net.minecraft.client.particle.ParticleTextureSheet getType() {\n\t\treturn net.minecraft.client.particle.ParticleTextureSheet.PARTICLE_SHEET_TRANSLUCENT;')
+ s='// Adapted from VADYM-RUST-MC, misterbobrust, PolyForm Noncommercial 1.0.0.\n'+s
+ (D/(name+'.java')).write_text(s,encoding='utf8')

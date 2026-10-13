@@ -1,0 +1,2365 @@
+{
+  "foundation": {
+    "sockets": [
+      {
+        "path": "foundation/sockets/foundation-top/1",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          2.5,
+          -1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-top/2",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -1.5,
+          2.5,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-top/3",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          2.5,
+          1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-top/4",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          1.5,
+          2.5,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-mid/1",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-mid/2",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -1.5,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-mid/3",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-mid/4",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          1.5,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-bot/1",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          -0.5,
+          -1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-bot/2",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -1.5,
+          -0.5,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-bot/3",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          -0.5,
+          1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/foundation-bot/4",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          1.5,
+          -0.5,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/wall-female/1",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -1.5
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/wall-female/2",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -1.5,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/wall-female/3",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          1.5
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/wall-female/4",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          1.5,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/ramp-female/1",
+        "type": 7,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/ramp-female/2",
+        "type": 7,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -1.5,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/ramp-female/3",
+        "type": 7,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/ramp-female/4",
+        "type": 7,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          1.5,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/block-female/1",
+        "type": 6,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.1,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/stairs-female/1",
+        "type": 9,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.1,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "foundation/sockets/misc-female/1",
+        "type": 3,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.85,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "healthThreshold": 0.25,
+    "maxDistance": 4.0,
+    "minDistance": 1.0
+  },
+  "foundation_triangle": {
+    "sockets": [
+      {
+        "path": "foundation.triangle/sockets/foundation-top/1",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          2.5,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/foundation-top/2",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          2.5,
+          1.299038
+        ],
+        "normal": [
+          -0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/foundation-top/3",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          2.5,
+          1.299038
+        ],
+        "normal": [
+          0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/foundation-mid/1",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/foundation-mid/2",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          1.0,
+          1.299038
+        ],
+        "normal": [
+          -0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/foundation-mid/3",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          1.0,
+          1.299038
+        ],
+        "normal": [
+          0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/foundation-bot/1",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          -0.5,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/foundation-bot/2",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          -0.5,
+          1.299038
+        ],
+        "normal": [
+          -0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/foundation-bot/3",
+        "type": 1,
+        "male": true,
+        "female": true,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          -0.5,
+          1.299038
+        ],
+        "normal": [
+          0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/ramp-female/1",
+        "type": 7,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/ramp-female/2",
+        "type": 7,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          1.0,
+          1.299038
+        ],
+        "normal": [
+          0.866025,
+          0.0,
+          -0.5
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/ramp-female/3",
+        "type": 7,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          1.0,
+          1.299038
+        ],
+        "normal": [
+          -0.866025,
+          0.0,
+          -0.5
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/wall\u2013female/1",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/wall\u2013female/2",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          1.0,
+          1.299038
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/wall\u2013female/3",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          1.0,
+          1.299038
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/stairs-female/1",
+        "type": 8,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.1,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/stairs-female/2",
+        "type": 8,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          1.1,
+          1.3
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "foundation.triangle/sockets/stairs-female/3",
+        "type": 8,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          1.1,
+          1.3
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      }
+    ],
+    "healthThreshold": 0.25,
+    "maxDistance": 4.0,
+    "minDistance": 1.0
+  },
+  "floor": {
+    "sockets": [
+      {
+        "path": "floor/sockets/wall-female/1",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.0,
+          -1.5
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/wall-female/2",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -1.5,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/wall-female/3",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/wall-female/4",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          1.5,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/floor-male/1",
+        "type": 2,
+        "male": true,
+        "female": false,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.25,
+        "position": [
+          0.0,
+          0.0,
+          -1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "floor/sockets/floor-male/2",
+        "type": 2,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.25,
+        "position": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "floor/sockets/floor-male/3",
+        "type": 2,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.25,
+        "position": [
+          -1.5,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/floor-male/4",
+        "type": 2,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.25,
+        "position": [
+          1.5,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/floor-female/1",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.0,
+          -1.5
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "floor/sockets/floor-female/2",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "floor/sockets/floor-female/3",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -1.5,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/floor-female/4",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          1.5,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          -1.0,
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/block-female/1",
+        "type": 6,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/stairs-female/1",
+        "type": 9,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "floor/sockets/misc-female/1",
+        "type": 3,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.85,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "healthThreshold": 0.25,
+    "maxDistance": 4.0,
+    "minDistance": 1.0
+  },
+  "floor_triangle": {
+    "sockets": [
+      {
+        "path": "floor.triangle/sockets/floor-male/1",
+        "type": 2,
+        "male": true,
+        "female": false,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.33000001311302185,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/floor-male/2",
+        "type": 2,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.33000001311302185,
+        "position": [
+          -0.75,
+          0.0,
+          1.299038
+        ],
+        "normal": [
+          -0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/floor-male/3",
+        "type": 2,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.33000001311302185,
+        "position": [
+          0.75,
+          0.0,
+          1.299038
+        ],
+        "normal": [
+          0.866025,
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/wall-female/1",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/wall-female/2",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          0.0,
+          1.299038
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/wall-female/3",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          0.0,
+          1.299038
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/floor-female/1",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "normal": [
+          1e-06,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/floor-female/2",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          0.0,
+          1.299038
+        ],
+        "normal": [
+          0.866025,
+          0.0,
+          -0.500001
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/floor-female/3",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          0.0,
+          1.299038
+        ],
+        "normal": [
+          -0.866026,
+          0.0,
+          -0.5
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/stairs-female/1",
+        "type": 8,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/stairs-female/2",
+        "type": 8,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          -0.75,
+          0.1,
+          1.299038
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "path": "floor.triangle/sockets/stairs-female/3",
+        "type": 8,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.75,
+          0.1,
+          1.299038
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      }
+    ],
+    "healthThreshold": 0.25,
+    "maxDistance": 4.0,
+    "minDistance": 1.0
+  },
+  "wall": {
+    "sockets": [
+      {
+        "path": "wall/sockets/wall-male",
+        "type": 5,
+        "male": true,
+        "female": false,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.699999988079071,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall/sockets/wall-female",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall/sockets/floor-female/1",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "wall/sockets/floor-female/2",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "wall/sockets/floor-female/3",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": true,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.000001
+        ]
+      },
+      {
+        "path": "wall/sockets/floor-female/4",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": true,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.000001
+        ]
+      },
+      {
+        "path": "wall/sockets/stairs-male/1",
+        "type": 8,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.0,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      }
+    ],
+    "healthThreshold": 0.25,
+    "maxDistance": 4.0,
+    "minDistance": 1.0
+  },
+  "wall_half": {
+    "sockets": [
+      {
+        "path": "wall.half/sockets/wall-male",
+        "type": 5,
+        "male": true,
+        "female": false,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.699999988079071,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.half/sockets/wall-female",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.half/sockets/floor-female/1",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "wall.half/sockets/floor-female/2",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "wall.half/sockets/stairs-male/1",
+        "type": 8,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.0,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      }
+    ],
+    "healthThreshold": 0.25,
+    "maxDistance": 4.0,
+    "minDistance": 1.0
+  },
+  "wall_doorway": {
+    "sockets": [
+      {
+        "path": "wall.doorway/sockets/wall-male",
+        "type": 5,
+        "male": true,
+        "female": false,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.699999988079071,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/wall-female",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/floor-female/1",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/floor-female/2",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/floor-female/3",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": true,
+        "noStability": true,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/floor-female/4",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": true,
+        "noStability": true,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/doorway-female/1",
+        "type": 4,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/doorway-female/2",
+        "type": 4,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/door-dressing-female/1",
+        "type": 16,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/door-dressing-female/2",
+        "type": 16,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.doorway/sockets/stairs-male/1",
+        "type": 8,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.0,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      }
+    ],
+    "maxDistance": 4.0,
+    "minDistance": 1.0,
+    "healthThreshold": 0.25
+  },
+  "wall_window": {
+    "sockets": [
+      {
+        "path": "wall.window/sockets/wall-male",
+        "type": 5,
+        "male": true,
+        "female": false,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.699999988079071,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/wall-female",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/floor-female/1",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/floor-female/2",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/floor-female/3",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": true,
+        "noStability": true,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/floor-female/4",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": true,
+        "noStability": true,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/window-female/1",
+        "type": 11,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/window-female/2",
+        "type": 11,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/shutters-female/1",
+        "type": 12,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/shutters-female/2",
+        "type": 12,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/dressing-female/1",
+        "type": 15,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/dressing-female/2",
+        "type": 15,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.window/sockets/stairs-male/1",
+        "type": 8,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.0,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      }
+    ],
+    "maxDistance": 4.0,
+    "minDistance": 1.0,
+    "healthThreshold": 0.25
+  },
+  "wall_frame": {
+    "sockets": [
+      {
+        "path": "wall.frame/sockets/wall-male",
+        "type": 5,
+        "male": true,
+        "female": false,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.699999988079071,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/wall-female",
+        "type": 5,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/door-dressing-female/1",
+        "type": 18,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/door-dressing-female/2",
+        "type": 18,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/floor-female/1",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/floor-female/2",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          3.0,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/floor-female/3",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": true,
+        "noStability": true,
+        "support": 0.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/floor-female/4",
+        "type": 2,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": true,
+        "noStability": true,
+        "support": 0.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          -0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/frame-female/1",
+        "type": 13,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/frame-female/2",
+        "type": 13,
+        "male": false,
+        "female": true,
+        "maleDummy": false,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 1.0,
+        "position": [
+          0.0,
+          1.5,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      },
+      {
+        "path": "wall.frame/sockets/stairs-male/1",
+        "type": 8,
+        "male": true,
+        "female": false,
+        "maleDummy": true,
+        "femaleDummy": false,
+        "noStability": false,
+        "support": 0.0,
+        "position": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      }
+    ],
+    "healthThreshold": 0.25,
+    "maxDistance": 4.0,
+    "minDistance": 1.0
+  }
+}

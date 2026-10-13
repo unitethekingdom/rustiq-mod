@@ -1,0 +1,13 @@
+package local.rustcraft.mixin;
+import local.rustcraft.combat.*;import net.minecraft.entity.player.PlayerEntity;import net.minecraft.entity.data.*;import net.minecraft.nbt.NbtCompound;import org.spongepowered.asm.mixin.*;import org.spongepowered.asm.mixin.injection.*;import org.spongepowered.asm.mixin.injection.callback.*;
+@Mixin(PlayerEntity.class)public abstract class RustWoundedMixin implements Wounded {
+ @Unique private static final TrackedData<Boolean> WOUND=DataTracker.registerData(PlayerEntity.class,TrackedDataHandlerRegistry.BOOLEAN);@Unique private static final TrackedData<Integer> TIMER=DataTracker.registerData(PlayerEntity.class,TrackedDataHandlerRegistry.INTEGER);
+ public boolean rustcraft$wounded(){return ((PlayerEntity)(Object)this).getDataTracker().get(WOUND);}public void rustcraft$wounded(boolean v){((PlayerEntity)(Object)this).getDataTracker().set(WOUND,v);}public int rustcraft$woundTicks(){return ((PlayerEntity)(Object)this).getDataTracker().get(TIMER);}public void rustcraft$woundTicks(int v){((PlayerEntity)(Object)this).getDataTracker().set(TIMER,v);}
+ @Inject(method="initDataTracker",at=@At("TAIL"))private void init(DataTracker.Builder b,CallbackInfo ci){b.add(WOUND,false);b.add(TIMER,0);}
+ @Inject(method="writeCustomDataToNbt",at=@At("TAIL"))private void save(NbtCompound n,CallbackInfo ci){n.putBoolean("rustWounded",rustcraft$wounded());n.putInt("rustWoundTimer",rustcraft$woundTicks());}
+ @Inject(method="readCustomDataFromNbt",at=@At("TAIL"))private void load(NbtCompound n,CallbackInfo ci){rustcraft$wounded(n.getBoolean("rustWounded"));rustcraft$woundTicks(n.getInt("rustWoundTimer"));}
+ @Inject(method="tick",at=@At("TAIL"))private void pose(CallbackInfo ci){if(rustcraft$wounded())((PlayerEntity)(Object)this).setPose(net.minecraft.entity.EntityPose.SWIMMING);}
+ @Inject(method="getHurtSound",at=@At("HEAD"),cancellable=true)private void hurtSound(net.minecraft.entity.damage.DamageSource source,CallbackInfoReturnable<net.minecraft.sound.SoundEvent> ci){if(source.isOf(net.minecraft.entity.damage.DamageTypes.PLAYER_ATTACK)||source.getTypeRegistryEntry().matchesKey(net.minecraft.registry.RegistryKey.of(net.minecraft.registry.RegistryKeys.DAMAGE_TYPE,local.rustcraft.Rustcraft.id("bullet"))))ci.setReturnValue(null);}
+ @Inject(method="getDeathSound",at=@At("HEAD"),cancellable=true)private void deathSound(CallbackInfoReturnable<net.minecraft.sound.SoundEvent> ci){ci.setReturnValue(null);}
+ @Inject(method="attack",at=@At("HEAD"),cancellable=true)private void attack(net.minecraft.entity.Entity target,CallbackInfo ci){if(rustcraft$wounded())ci.cancel();}
+}

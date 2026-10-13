@@ -1,0 +1,27 @@
+.gradle/
+build/
+run/
+run-qa/
+backups/
+.venv/
+asset-import/
+dist/
+*.log
+
+# Local client/server state and machine-specific files
+/run-client-2/
+/server-local/
+/logs/
+.idea/
+.vscode/
+*.iml
+*.hprof
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+__pycache__/
+.DS_Store
+Thumbs.db

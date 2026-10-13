@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "rustcraft",
+  "version": "${version}",
+  "name": "Rustiq",
+  "description": "Rust construction, hammer wheel and animated AK/SAR weapons with locally imported Rust assets.",
+  "environment": "*",
+  "mixins": [
+    "rustcraft.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "local.rustcraft.Rustcraft"
+    ],
+    "client": [
+      "local.rustcraft.client.RustcraftClient"
+    ],
+    "fabric-gametest": [
+      "local.rustcraft.combat.DedicatedCombatQA",
+      "local.rustcraft.survival.DedicatedSurvivalQA",
+      "local.rustcraft.weapon.DedicatedActionQA",
+      "local.rustcraft.input.DedicatedInteractionQA",
+      "local.rustcraft.loot.DedicatedLootQA",
+      "local.rustcraft.medical.DedicatedMedicalQA",
+      "local.rustcraft.mining.DedicatedMiningQA",
+      "local.rustcraft.mining.DedicatedAnimationQA",
+      "local.rustcraft.build.DedicatedBuildQA",
+      "local.rustcraft.build.DedicatedDeployableSupportQA",
+      "local.rustcraft.build.DedicatedPlacementQA",
+      "local.rustcraft.build.DedicatedPlacement0823QA",
+      "local.rustcraft.build.DedicatedPlacement0824QA",
+      "local.rustcraft.movement.DedicatedMovement0825QA",
+      "local.rustcraft.build.DedicatedMechanics0826QA",
+      "local.rustcraft.build.DedicatedDonor0827QA",
+      "local.rustcraft.build.DedicatedFixes0828QA",
+      "local.rustcraft.team.DedicatedTeamsQA"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
